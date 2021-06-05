@@ -4,3 +4,16 @@ Every piece of content that is added to the network will have metadata associate
 
 Myconet will borrow some ideas from existing p2p technologies ([BTFS](https://www.bittorrent.com/token/bittorrent-file-system/faq/)) and modify as needed. For example, A file will be divided into chunks much like bot torrent does. (just an idea).
 
+Metadata list
+
+1) File Hash
+2) # of blocks
+3) Block hash list
+4) File name
+5) Tags
+6) Description
+7) Size
+8) Vote:Keep
+9) Vote:Delete
+
+
