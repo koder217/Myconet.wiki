@@ -11,7 +11,7 @@ Myconet's main purpose is data resiliency and to battle censorship long into the
 
 Having said that, A p2p network will not last long if it's infected with harmful, illegal content like copyright violations, child pornography etc. A content polling mechanism will be implemented where every logical piece of content will be voted on by a human being and the network will automatically moderate the content based on the poll. Myconet assumes there is more good in the world than bad and more people who are ethical and moral than malicious. A piece of controversial content like say a video of Tiananmen Square massacre might be "banned" my a country but the people might want to watch it. So, they will vote on the content to "keep" so the network will retain such content. If there is a video of harmful content like sexual abuse of someone, people will vote to "remove". The network will detect such flags and poll results and will choose to forward or not on the network. 
 
-Every piece of content on the network will have extensive metadata created at source and then enhanced by users on network. Such type of rich, standardised content metadata and metadata aware network is what differentiates Myconet to other p2p network.
+Every piece of content on the network will have extensive metadata created at source and then enhanced by users on network. Such type of rich, standardised, wiki-fied content metadata and a metadata aware network is what differentiates Myconet to other p2p network.
 
 Design goals:
 1) Pure ipv6 p2p network
@@ -43,6 +43,6 @@ A node on Myconet is expected to do the following things
 User journey will be very simple:
 1) User downloads and installs Myconet software from Github.
 2) Dedicates some amount of the devices resources, network bandwidth, hard disk space, ram and cpu usage for the network.
-3) Specifies some paths like downloads folder etc.
+3) Adds a piece of content to the network by creating a content 'package' with metadata.
 4) Starts/Stops myconet service.
 5) Searches for data or views some data from a bookmarked Myconet resource identifier (MRI) a Myconet equivalent to URI.
