@@ -1,16 +1,15 @@
-Myconet (name inspired from [Mycology](https://en.wikipedia.org/wiki/Mycology)) is planned to be a purely ipv6 based p2p network without any leaders, where every device is both data source and a networking device.
+Myconet (name inspired from [Mycorrhizal network](https://en.wikipedia.org/wiki/Mycorrhizal_network)) is planned to be a purely ipv6 based p2p network without any leaders, where every device is both data source and a networking device.
 
 Myconet is not built for anonymity like Tor network, even though both networks might have some similarities. No devices are on the network specifically for routing. If anonymity can be achieved natively, great! but it's not the primary reason for it. A top of the mind solution to anonymity can be spinning up a temporary VPS on a cloud like digital ocean, installing, using myconet on it and terminating the instance.
 
 Myconet's main purpose is data resiliency and to battle censorship long into the future as more and more power structures, like governments and private companies seek to control data and data's accessibility. Any information on Myconet will be forever and cannot be deleted since there will never be a single node containing information and no single node responsible for routing that data. While "anything on internet is forever" already exists, having such information always available to everyone is still a problem. Durability and Availability are two different things. Data on internet might be durable, but it may not be available for consumption.
 
-There are no nodes on the network specifically for tracking like BitTorrent trackers to maintain list of peers on the network for a resource.
+There are no nodes on the network specifically to maintain list of peers on the network for tracking like BitTorrent trackers.
 
-Every node on the network is believed to be unreliable/ephemeral in nature. Since all the devices in the network are expected to be a personal devices like laptop/desktop/smartphone or a VM on a cloud server, any of which can be turned off at anytime, no node on the network is expected to be reliable, which means the network itself is unreliable. This is in stark contrast to normal internet where servers and routers are expected to be highly reliable, always on devices.
-Unreliability is going to be an inherent property of Myconet. This will be worked around with redundancy/replication of both data and network or with some other methods.
+Every node on the network is believed to be unreliable/ephemeral in nature. Since all the devices in the network are expected to be a personal devices like laptop/desktop/smartphone or a VM on a cloud server, any of which can be turned off at anytime, no node on the network is expected to be reliable, which means the network itself is unreliable. This is in stark contrast to normal internet where servers and routers are expected to be highly reliable, always on devices. Unreliability is going to be an inherent property of Myconet. This will be worked around with redundancy/replication of both data and network or with some other methods.
 
 Design goals:
-1) Pure p2p network
+1) Pure ipv6 p2p network
 2) No leaders or "central" nodes (no quorum or leader election headaches)
 3) Data resiliency
 4) Network resiliency
@@ -18,9 +17,11 @@ Design goals:
 6) Performant
 7) API for developers to build apps for Myconet
 
-Myconet can be used for any kind of data - documents, video streaming or even website snapshots. I envision a developer creating a website (Mycosite) which can be "put out there" for anyone to access. A node downloads the entire Mycosite package and browses the site, unlike a normal website where every click of a link makes a new http request to the server. Would be an interesting to see if this can be achieved.
+Myconet can be used for any kind of data - documents, video streaming or even website snapshots. I envision a developer creating a website (Mycosite) which can be put out there for anyone to access. A node downloads the entire Mycosite package and browses the site, unlike a normal website where every click of a link makes a new http request to the server. Would be interesting to see if this can be achieved.
 
-Myconet will require a discovery service, a search service which can scan the network and return results. This is going to be an extremely tricky problem to solve since no node on the network is expected to be a high performance device.
+Myconet will require a discovery service, a search service which can scan the network and return results. This is going to be an extremely tricky problem to solve since no node on the network is expected to be a high performance device and the amount of network area to be scanned can be vast.
+
+Myconet will push distributed computing to its limit.
 
 Myconet must also be resilient to DoS attacks that can burden a network with excess traffic and virus attacks which can quickly spread.
 
